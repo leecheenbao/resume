@@ -183,6 +183,55 @@
 
                 <div class="projects-grid">
 
+                    <!-- 企業知識庫 RAG 問答系統 -->
+                    <div class="project-card" data-category="backend">
+                        <div class="project-image">
+                            <img src="img/rag.svg" alt="企業知識庫 RAG 問答系統架構">
+                            <div class="project-links">
+                                <a href="https://github.com/leecheenbao/rag-knowledge-base" target="_blank"
+                                    class="project-link">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>企業知識庫 RAG 問答系統</h3>
+                            <div class="project-description">
+                                <h4>專案簡介</h4>
+                                <p>以 Spring Boot 4 + Spring AI 2 打造的 RAG 知識庫後端：上傳 PDF／Word 後自動解析、切塊並向量化，提問時檢索相關片段交給 LLM，產生附引用來源的答案。</p>
+                                <h4>負責內容</h4>
+                                <ul class="project-highlights">
+                                        <li>
+                                            <i class="fas fa-check-circle"></i>
+                                            以 Spring AI 串接 Ollama（Qwen2.5、bge-m3），實作文件解析、切塊、向量化與 pgvector 相似度檢索
+                                        </li>
+                                        <li>
+                                            <i class="fas fa-check-circle"></i>
+                                            提供附引用來源的問答 API、SSE 串流與多輪對話記憶；呼叫成功後才寫入記憶，AI 服務錯誤轉為明確錯誤碼
+                                        </li>
+                                        <li>
+                                            <i class="fas fa-check-circle"></i>
+                                            設計 MySQL 存業務資料、pgvector 存向量的雙資料來源架構，片段以 documentId 對應文件紀錄
+                                        </li>
+                                        <li>
+                                            <i class="fas fa-check-circle"></i>
+                                            建立檢索評估腳本，改用多語言 embedding 並加入中文斷句切塊，檢索命中率由 7/11 提升至 11/11
+                                        </li>
+                                </ul>
+                            </div>
+                            <div class="project-tech">
+                                <span class="tech-tag">Java 17</span>
+                                <span class="tech-tag">Spring Boot</span>
+                                <span class="tech-tag">Spring AI</span>
+                                <span class="tech-tag">pgvector</span>
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">Ollama</span>
+                                <span class="tech-tag">SSE</span>
+                                <span class="tech-tag">Docker</span>
+                            </div>
+                        </div>
+                    </div>
+
                     <!-- 企業 EAP 管理系統 -->
                     <div class="project-card" data-category="backend">
                         <div class="project-image">

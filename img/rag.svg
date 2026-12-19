@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="-apple-system, 'Noto Sans TC', 'PingFang TC', sans-serif">
+  <rect width="640" height="300" fill="#f8f9fa"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7f8c8d"/>
+    </marker>
+    <style>
+      .box{fill:#fff;stroke:#3498db;stroke-width:1.5}
+      .db{fill:#eaf4fc;stroke:#2c3e50;stroke-width:1.5}
+      .t{font-size:13px;fill:#2c3e50;text-anchor:middle}
+      .s{font-size:10.5px;fill:#7f8c8d;text-anchor:middle}
+      .h{font-size:12px;fill:#3498db;font-weight:600}
+      .l{stroke:#7f8c8d;stroke-width:1.5;fill:none;marker-end:url(#a)}
+    </style>
+  </defs>
+
+  <text x="24" y="34" class="h">文件匯入</text>
+  <rect x="24" y="46" width="110" height="48" rx="8" class="box"/>
+  <text x="79" y="67" class="t">PDF / Word</text><text x="79" y="84" class="s">上傳</text>
+  <rect x="164" y="46" width="120" height="48" rx="8" class="box"/>
+  <text x="224" y="67" class="t">Tika 解析</text><text x="224" y="84" class="s">中文斷句切塊</text>
+  <rect x="314" y="46" width="120" height="48" rx="8" class="box"/>
+  <text x="374" y="67" class="t">bge-m3</text><text x="374" y="84" class="s">向量化 1024 維</text>
+  <rect x="470" y="40" width="146" height="60" rx="10" class="db"/>
+  <text x="543" y="66" class="t">pgvector</text><text x="543" y="84" class="s">HNSW · cosine</text>
+  <path d="M134 70 H160" class="l"/><path d="M284 70 H310" class="l"/><path d="M434 70 H466" class="l"/>
+
+  <text x="24" y="160" class="h">問答</text>
+  <rect x="24" y="172" width="110" height="48" rx="8" class="box"/>
+  <text x="79" y="193" class="t">提問</text><text x="79" y="210" class="s">conversationId</text>
+  <rect x="164" y="172" width="120" height="48" rx="8" class="box"/>
+  <text x="224" y="193" class="t">相似度檢索</text><text x="224" y="210" class="s">top-k · 門檻</text>
+  <rect x="314" y="172" width="120" height="48" rx="8" class="box"/>
+  <text x="374" y="193" class="t">Qwen2.5 LLM</text><text x="374" y="210" class="s">Spring AI</text>
+  <rect x="470" y="172" width="146" height="48" rx="8" class="box"/>
+  <text x="543" y="193" class="t">答案 + 引用來源</text><text x="543" y="210" class="s">SSE 串流</text>
+  <path d="M134 196 H160" class="l"/><path d="M284 196 H310" class="l"/><path d="M434 196 H466" class="l"/>
+  <path d="M543 100 V130 H224 V168" class="l" stroke-dasharray="4 3"/>
+
+  <rect x="164" y="248" width="270" height="34" rx="10" class="db"/>
+  <text x="299" y="270" class="t">MySQL：文件紀錄 · 對話記憶</text>
+  <path d="M374 220 V244" class="l"/>
+</svg>
