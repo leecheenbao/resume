@@ -95,23 +95,38 @@ h4 { font-size: 11pt; color: #555; margin: 8px 0 4px; }
 footer { margin-top: 24px; padding-top: 12px; border-top: 1px solid #ddd; font-size: 9pt; color: #888; text-align: center; }
 footer .social-links { display: none; }
 
-/* 列印優化 */
+/* 列印優化：壓縮至約 3 頁 */
+@page { size: A4; margin: 12mm 14mm; }
 @media print {
-    body { padding: 12mm; }
+    body { padding: 0; font-size: 9.5pt; line-height: 1.35; }
     .timeline-item, .project-card, .skill-category, .education-card { break-inside: avoid; }
-    /* 職涯目標整塊自新頁起排，避免與「工作特質」擠在同一頁尾 */
-    .career-list {
-        break-before: page;
-        page-break-before: always;
-    }
-    /* Side Projects 區塊自新頁起排 */
-    #projects {
-        break-before: page;
-        page-break-before: always;
-    }
-    /* 教育背景自新頁起排 */
-    #education {
-        break-before: page;
-        page-break-before: always;
-    }
+    h2, .section-title { margin: 12px 0 8px; break-after: avoid; }
+    .profile-intro { margin-bottom: 8px; }
+    .profile-photo img { width: 100px; height: 100px; }
+    .profile-header p { margin-bottom: 3px; font-size: 9.5pt; }
+    .profile-details h3 { margin-top: 6px; }
+    .profile-details ul { margin: 4px 0 6px 18px; }
+    .profile-details li, .job-description li { margin-bottom: 1px; }
+    .timeline-item { margin-bottom: 8px; }
+    .timeline-content h4 { margin-bottom: 3px; }
+    .project-card { border: none; border-left: 2px solid #e0e0e0; padding: 0 0 0 10px; margin-bottom: 10px; }
+    .project-description { margin: 2px 0; font-size: 9pt; }
+    .project-description h4 { display: none; }
+    .project-description p { margin-bottom: 2px; }
+    .project-highlights { margin: 2px 0 2px 18px; }
+    .project-highlights li { margin-bottom: 0; }
+    .project-tech { margin-top: 2px; padding-top: 0; border-top: none; }
+    .tech-tag, .skill-detail span { padding: 0 6px; font-size: 8.5pt; }
+    .skill-category { margin-bottom: 8px; }
+    .skill-category h4 { margin-bottom: 4px; }
+    .skill-items { gap: 4px 12px; }
+    .education-card { margin-bottom: 8px; }
+    .info-card { padding: 6px 10px; }
+    /* 與「技能專長」重複的摘要清單、版權頁尾在 PDF 中省略 */
+    .profile-description, footer { display: none; }
+    .contact-info { gap: 8px; }
+    /* 教育背景只留學校、科系與時間 */
+    .education-details { display: none; }
+    .education-card { margin-bottom: 4px; }
+    .education-school { margin-bottom: 0; }
 }
