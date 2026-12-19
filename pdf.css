@@ -96,7 +96,7 @@ footer { margin-top: 24px; padding-top: 12px; border-top: 1px solid #ddd; font-s
 footer .social-links { display: none; }
 
 /* 列印優化：壓縮至約 3 頁 */
-@page { size: A4; margin: 12mm 14mm; }
+@page { size: A4; margin: 10mm 14mm; }
 @media print {
     body { padding: 0; font-size: 9.5pt; line-height: 1.35; }
     .timeline-item, .project-card, .skill-category, .education-card { break-inside: avoid; }
